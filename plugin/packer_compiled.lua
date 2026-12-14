@@ -162,6 +162,17 @@ _G.packer_plugins = {
     path = "/Users/sixstring982/.local/share/nvim/site/pack/packer/start/melange-nvim",
     url = "https://github.com/savq/melange-nvim"
   },
+  neogit = {
+    commands = { "Neogit" },
+    keys = { { "<leader>gg", "<cmd>Neogit<cr>",
+        desc = "Show Neogit UI"
+      } },
+    loaded = false,
+    needs_bufread = false,
+    only_cond = false,
+    path = "/Users/sixstring982/.local/share/nvim/site/pack/packer/opt/neogit",
+    url = "https://github.com/NeogitOrg/neogit"
+  },
   nvim = {
     loaded = true,
     path = "/Users/sixstring982/.local/share/nvim/site/pack/packer/start/nvim",
@@ -211,7 +222,7 @@ _G.packer_plugins = {
     url = "https://github.com/nvim-lua/plenary.nvim"
   },
   ["rest.nvim"] = {
-    config = { "\27LJ\2\n>\0\1\5\0\4\0\0066\1\0\0009\1\1\0019\1\2\0015\3\3\0\18\4\0\0D\1\3\0\1\5\0\0\ttidy\a-i\a-q\6-\vsystem\afn\bvim¿\3\1\0\6\0\r\0\0176\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0005\3\4\0=\3\5\0025\3\6\0005\4\a\0003\5\b\0=\5\t\4=\4\n\3=\3\v\0024\3\0\0=\3\f\2B\0\2\1K\0\1\0\29custom_dynamic_variables\vresult\15formatters\thtml\0\1\0\2\thtml\0\tjson\ajq\1\0\5\rshow_url\2\15formatters\0\17show_headers\2\19show_http_info\2\22show_curl_command\1\14highlight\1\0\2\ftimeout\3ñ\1\fenabled\2\1\0\n\26result_split_in_place\1\20jump_to_request\1\14highlight\0\29custom_dynamic_variables\0\17yank_dry_run\2\15encode_url\2\26skip_ssl_verification\1\renv_file\t.env\28result_split_horizontal\2\vresult\0\nsetup\14rest-nvim\frequire\0" },
+    config = { "\27LJ\2\n>\0\1\5\0\4\0\0066\1\0\0009\1\1\0019\1\2\0015\3\3\0\18\4\0\0D\1\3\0\1\5\0\0\ttidy\a-i\a-q\6-\vsystem\afn\bvim¿\3\1\0\6\0\r\0\0176\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0005\3\4\0=\3\5\0025\3\6\0005\4\a\0003\5\b\0=\5\t\4=\4\n\3=\3\v\0024\3\0\0=\3\f\2B\0\2\1K\0\1\0\29custom_dynamic_variables\vresult\15formatters\thtml\0\1\0\2\tjson\ajq\thtml\0\1\0\5\17show_headers\2\19show_http_info\2\22show_curl_command\1\rshow_url\2\15formatters\0\14highlight\1\0\2\fenabled\2\ftimeout\3ñ\1\1\0\n\renv_file\t.env\vresult\0\14highlight\0\28result_split_horizontal\2\17yank_dry_run\2\15encode_url\2\26skip_ssl_verification\1\26result_split_in_place\1\20jump_to_request\1\29custom_dynamic_variables\0\nsetup\14rest-nvim\frequire\0" },
     loaded = true,
     path = "/Users/sixstring982/.local/share/nvim/site/pack/packer/start/rest.nvim",
     url = "https://github.com/rest-nvim/rest.nvim"
@@ -298,7 +309,7 @@ try_loadstring("\27LJ\2\nk\0\0\4\0\6\0\t6\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\4\00
 time([[Config for oil.nvim]], false)
 -- Config for: rest.nvim
 time([[Config for rest.nvim]], true)
-try_loadstring("\27LJ\2\n>\0\1\5\0\4\0\0066\1\0\0009\1\1\0019\1\2\0015\3\3\0\18\4\0\0D\1\3\0\1\5\0\0\ttidy\a-i\a-q\6-\vsystem\afn\bvim¿\3\1\0\6\0\r\0\0176\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0005\3\4\0=\3\5\0025\3\6\0005\4\a\0003\5\b\0=\5\t\4=\4\n\3=\3\v\0024\3\0\0=\3\f\2B\0\2\1K\0\1\0\29custom_dynamic_variables\vresult\15formatters\thtml\0\1\0\2\thtml\0\tjson\ajq\1\0\5\rshow_url\2\15formatters\0\17show_headers\2\19show_http_info\2\22show_curl_command\1\14highlight\1\0\2\ftimeout\3ñ\1\fenabled\2\1\0\n\26result_split_in_place\1\20jump_to_request\1\14highlight\0\29custom_dynamic_variables\0\17yank_dry_run\2\15encode_url\2\26skip_ssl_verification\1\renv_file\t.env\28result_split_horizontal\2\vresult\0\nsetup\14rest-nvim\frequire\0", "config", "rest.nvim")
+try_loadstring("\27LJ\2\n>\0\1\5\0\4\0\0066\1\0\0009\1\1\0019\1\2\0015\3\3\0\18\4\0\0D\1\3\0\1\5\0\0\ttidy\a-i\a-q\6-\vsystem\afn\bvim¿\3\1\0\6\0\r\0\0176\0\0\0'\2\1\0B\0\2\0029\0\2\0005\2\3\0005\3\4\0=\3\5\0025\3\6\0005\4\a\0003\5\b\0=\5\t\4=\4\n\3=\3\v\0024\3\0\0=\3\f\2B\0\2\1K\0\1\0\29custom_dynamic_variables\vresult\15formatters\thtml\0\1\0\2\tjson\ajq\thtml\0\1\0\5\17show_headers\2\19show_http_info\2\22show_curl_command\1\rshow_url\2\15formatters\0\14highlight\1\0\2\fenabled\2\ftimeout\3ñ\1\1\0\n\renv_file\t.env\vresult\0\14highlight\0\28result_split_horizontal\2\17yank_dry_run\2\15encode_url\2\26skip_ssl_verification\1\26result_split_in_place\1\20jump_to_request\1\29custom_dynamic_variables\0\nsetup\14rest-nvim\frequire\0", "config", "rest.nvim")
 time([[Config for rest.nvim]], false)
 -- Config for: fidget.nvim
 time([[Config for fidget.nvim]], true)
@@ -310,11 +321,28 @@ time([[Conditional loading of telescope-fzf-native.nvim]], true)
 time([[Conditional loading of telescope-fzf-native.nvim]], false)
 -- Load plugins in order defined by `after`
 time([[Sequenced loading]], true)
-vim.cmd [[ packadd nvim-cmp ]]
-vim.cmd [[ packadd LuaSnip ]]
 vim.cmd [[ packadd nvim-treesitter ]]
 vim.cmd [[ packadd nvim-treesitter-textobjects ]]
+vim.cmd [[ packadd nvim-cmp ]]
+vim.cmd [[ packadd LuaSnip ]]
 time([[Sequenced loading]], false)
+
+-- Command lazy-loads
+time([[Defining lazy-load commands]], true)
+pcall(vim.api.nvim_create_user_command, 'Neogit', function(cmdargs)
+          require('packer.load')({'neogit'}, { cmd = 'Neogit', l1 = cmdargs.line1, l2 = cmdargs.line2, bang = cmdargs.bang, args = cmdargs.args, mods = cmdargs.mods }, _G.packer_plugins)
+        end,
+        {nargs = '*', range = true, bang = true, complete = function()
+          require('packer.load')({'neogit'}, {}, _G.packer_plugins)
+          return vim.fn.getcompletion('Neogit ', 'cmdline')
+      end})
+time([[Defining lazy-load commands]], false)
+
+-- Keymap lazy-loads
+time([[Defining lazy-load keymaps]], true)
+vim.cmd [[<leader>ggnoremap <silent> <cmd>Neogit<cr> <cmd>lua require("packer.load")({'neogit'}, { keys = "<lt>cmd>Neogit<lt>cr>", prefix = "" }, _G.packer_plugins)<cr>]]
+time([[Defining lazy-load keymaps]], false)
+
 
 _G._packer.inside_compile = false
 if _G._packer.needs_bufread == true then

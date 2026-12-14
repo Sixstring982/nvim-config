@@ -221,6 +221,32 @@ packer.startup(function(use)
 		end,
 	})
 
+  -- neogit: More thorough git tooling
+  use({
+    "NeogitOrg/neogit",
+    lazy = true,
+    dependencies = {
+      -- Only one of these is needed.
+      "sindrets/diffview.nvim",        -- optional
+      "esmuellert/codediff.nvim",      -- optional
+
+      -- For a custom log pager
+      "m00qek/baleia.nvim",            -- optional
+
+      -- Only one of these is needed.
+      "nvim-telescope/telescope.nvim", -- optional
+
+      -- Diff view
+      "sindrets/diffview.nvim"
+    },
+    diffview = true,
+    git_services = {},
+    cmd = "Neogit",
+    keys = {
+      { "<leader>gg", "<cmd>Neogit<cr>", desc = "Show Neogit UI" }
+    }
+  })
+
 	if is_bootstrapped then
 		require("packer").sync()
 	end

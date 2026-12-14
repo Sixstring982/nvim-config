@@ -90,3 +90,4 @@ validators
 whitelist
 Ansible
 variadic
+fn/!

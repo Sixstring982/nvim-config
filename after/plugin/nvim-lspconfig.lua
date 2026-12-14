@@ -158,8 +158,13 @@ vim.api.nvim_create_autocmd("FileType", {
         name = "rust-analyzer",
         cmd = { "rust-analyzer" },
         root_dir = root_dir,
-        settings = {
-        }
+        -- settings = {
+        --   ["rust-analyzer"] = {
+        --     cargo = {
+        --       features = { "all" },
+        --     },
+        --   }
+        -- }
       })
     end)
 

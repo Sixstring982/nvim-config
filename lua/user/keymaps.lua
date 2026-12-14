@@ -146,7 +146,7 @@ end)
 -- Git commands
 --
 -- [G]it [s]tatus (open Fugitive)
-nnoremap("<Space>gs", "<cmd>Gedit :<CR>")
+nnoremap("<Space>gs", "<cmd>Neogit<CR>")
 -- [G]it [d]iff (for fixing merge conflicts)
 nnoremap("<Space>gd", function()
 	-- Open a new tab focusing the current file...
